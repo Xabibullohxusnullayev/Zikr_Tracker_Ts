@@ -1,0 +1,1 @@
+{"version":3,"file":"prototype.js","sourceRoot":"","sources":["../../src/patterns/prototype.ts"],"names":[],"mappings":"AAAA,sDAAsD;AACtD,OAAO,EAAa,MAAM,WAAW,CAAC;AAEtC,MAAM,OAAO,aAAa;IACtB,YACW,IAAY,EACZ,WAAmB;QADnB,SAAI,GAAJ,IAAI,CAAQ;QACZ,gBAAW,GAAX,WAAW,CAAQ;IAC5B,CAAC;IAEH,KAAK;QACD,OAAO,IAAI,aAAa,CAAC,IAAI,CAAC,IAAI,EAAE,IAAI,CAAC,WAAW,CAAC,CAAA;IACzD,CAAC;CACJ"}

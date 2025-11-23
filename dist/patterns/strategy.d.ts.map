@@ -1,0 +1,1 @@
+{"version":3,"file":"strategy.d.ts","sourceRoot":"","sources":["../../src/patterns/strategy.ts"],"names":[],"mappings":"AAEA,MAAM,WAAW,gBAAgB;IAC7B,SAAS,CAAC,OAAO,EAAE,MAAM,GAAG,MAAM,CAAA;CACrC;AAED,qBAAa,mBAAoB,YAAW,gBAAgB;IACxD,SAAS,CAAC,OAAO,EAAE,MAAM,GAAG,MAAM;CAGrC;AAED,qBAAa,mBAAoB,YAAW,gBAAgB;IACxD,SAAS,CAAC,OAAO,EAAE,MAAM,GAAG,MAAM;CAGrC"}
